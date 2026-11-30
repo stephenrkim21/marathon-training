@@ -43,3 +43,10 @@
 .today-jump { margin-top: 10px; color: #fff; background: #252525; border: 1px solid #777; }
 .today-jump:hover { color: #fff; background: #393939; }
 .today-workout :focus-visible { outline: 2px solid #ffb39c; outline-offset: 3px; }
+
+
+/* Keep the workout disclosure readable on its light surface. */
+.today-details, .today-details > summary { color: #181818; }
+.today-details > summary { padding: 12px; }
+.today-details > summary::after { content: "+"; }
+.today-details[open] > summary::after { content: "−"; }
