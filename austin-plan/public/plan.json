@@ -73,7 +73,7 @@
       "blurb": "Three weeks of reduced mileage with brief marathon-pace practice and fresher legs for race day."
     }
   ],
-  "status": "3:30 Austin Marathon goal on February 14, 2027. January 17–23 is a conditional 50-mile peak with a 18-mile long run. Taper to 30, 22 and 9 pre-race miles.",
+  "status": "3:30 Austin Marathon goal on February 14, 2027. January 17–23 is a conditional 50-mile peak with a 20-mile long-run target and an 18-mile fallback. Taper to 30, 22 and 9 pre-race miles.",
   "weeks": [
     {
       "week": 1,
@@ -1337,10 +1337,10 @@
           "date": "2027-01-18",
           "dow": 0,
           "type": "easy",
-          "miles": 7,
+          "miles": 6,
           "title": "Recovery run",
           "paceKey": "recovery",
-          "desc": "Run 7 miles at 10:10/mi. Use a flat route and start at 10:10/mi for the first mile. Keep it at RPE 2 out of 10.",
+          "desc": "Run 6 miles at 10:10/mi. Use a flat route and start at 10:10/mi for the first mile. Keep it at RPE 2 out of 10.",
           "pace": "10:10/mi",
           "cal": {
             "allDay": true
@@ -1376,10 +1376,10 @@
           "date": "2027-01-21",
           "dow": 3,
           "type": "easy",
-          "miles": 7,
+          "miles": 6,
           "title": "Easy run before Saturday",
           "paceKey": "easy",
-          "desc": "Run 7 miles at 9:45/mi. Keep the route flat and the effort low so your legs feel fresh on Saturday.",
+          "desc": "Run 6 miles at 9:45/mi. Keep the route flat and the effort low so your legs feel fresh on Saturday.",
           "pace": "9:45/mi",
           "cal": {
             "allDay": true
@@ -1400,15 +1400,15 @@
           "date": "2027-01-23",
           "dow": 5,
           "type": "long",
-          "miles": 18,
-          "title": "Peak easy long run",
+          "miles": 20,
+          "title": "20-mile peak long run",
           "paceKey": "long",
-          "desc": "Run 18 miles or three hours, whichever comes first. Target 9:45/mi on flat sections and keep the effort conversational on hills. Attempt the full run if you completed the 17-mile rehearsal and recovered normally. Otherwise repeat your last well-tolerated long run. Wear your race shoes, use your practiced fueling from early in the run, and keep the downhills relaxed.",
+          "desc": "Run up to 20 miles or 3 hours 15 minutes, whichever comes first, if you have been running consistently in the high 30s to low 40s or above and recovered normally from the January 16 rehearsal. Target 9:45/mi on flat sections and keep the effort conversational on rolling terrain. If you are still carrying fatigue, cap this run at 18 miles or 3 hours, whichever comes first. If the rehearsal was not well tolerated, repeat your last comfortable long-run distance instead. Wear your race shoes, start your practiced fueling early, and keep the downhills relaxed.",
           "pace": "9:45/mi",
           "cal": {
             "allDay": true
           },
-          "maxDurationMinutes": 210
+          "maxDurationMinutes": 195
         },
         {
           "date": "2027-01-24",
@@ -1725,7 +1725,7 @@
     "https://www.ausport.gov.au/ais/nutrition/supplements/group_a/sports-foods2/sports-gels",
     "https://www.halhigdon.com/training-programs/marathon-training/intermediate-1-marathon/"
   ],
-  "version": "stephen-330-exact-paces-50mi-2026-11-19-18mi-long",
+  "version": "stephen-330-exact-paces-50mi-2026-11-19-20mi-long",
   "qualityRule": "Warm-ups, recovery jogs and cool-downs are included in the stated mileage. Do the faster blocks when easy effort and recovery have been normal. If not, run easy at the same or shorter distance.",
   "longRunProgression": {
     "readyStepMiles": 2,
