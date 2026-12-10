@@ -799,7 +799,7 @@
           "miles": 6,
           "title": "3 × 1 mile of marathon-pace progression",
           "paceKey": "mp",
-          "desc": "Warm up for 1.5 miles at 9:25/mi. Run 3 × 1 mile at 8:01/mi. Jog 0.25 mile at 9:55/mi between reps. Cool down for 1 mile at 9:25/mi. Run the first rep at the listed pace and keep the third smooth. If still fatigued or the pace feels hard early, finish the remaining mileage at 9:25/mi if comfortable.",
+          "desc": "Warm up for 1.5 miles at 9:25/mi. Run 3 × 1 mile at 8:01/mi. Jog 0.25 mile at 9:55/mi between reps. Cool down for 1 mile at 9:25/mi. Run the first rep at the listed pace and keep the third smooth. If still fatigued or the pace feels hard early, finish the remaining mileage at 9:25/mi if comfortable. Do Strength B after the run, upper-body/core only. Complete one light set per exercise.",
           "pace": "8:01/mi work blocks · 9:25/mi easy",
           "cal": {
             "allDay": true
@@ -871,7 +871,7 @@
           "miles": 5,
           "title": "Easy aerobic run",
           "paceKey": "easy",
-          "desc": "Run 5 miles at 9:25/mi. Let the pace slow if you cannot speak in full sentences. Start the first mile at 9:55/mi, then settle into a pace where you can speak in full sentences. If recovered and pain-free, include 4 × 15 seconds on flat ground at 7:15/mi with 75 seconds of jogging at 9:55/mi between. Strides should feel smooth at about RPE 6 out of 10. Strength A is optional after the run.",
+          "desc": "Run 5 miles at 9:25/mi. Let the pace slow if you cannot speak in full sentences. Start the first mile at 9:55/mi, then settle into a pace where you can speak in full sentences. If recovered and pain-free, include 4 × 15 seconds on flat ground at 7:15/mi with 75 seconds of jogging at 9:55/mi between. Strides should feel smooth at about RPE 6 out of 10. Do Strength A after the run if recovered. Keep 2–3 good reps in reserve.",
           "pace": "9:25/mi",
           "cal": {
             "allDay": true
@@ -895,7 +895,7 @@
           "miles": 5,
           "title": "2 steady miles during cutback week",
           "paceKey": "mp",
-          "desc": "Warm up for 1.5 miles at 9:25/mi. Run 2 continuous miles at 8:10/mi. Cool down for 1.5 miles at 9:25/mi. Keep the effort around RPE 5 out of 10 and finish fresh. If still fatigued or the pace feels hard early, finish the remaining mileage at 9:25/mi if comfortable.",
+          "desc": "Warm up for 1.5 miles at 9:25/mi. Run 2 continuous miles at 8:10/mi. Cool down for 1.5 miles at 9:25/mi. Keep the effort around RPE 5 out of 10 and finish fresh. If still fatigued or the pace feels hard early, finish the remaining mileage at 9:25/mi if comfortable. Do Strength B after the run, upper-body/core only.",
           "pace": "8:10/mi work blocks · 9:25/mi easy",
           "cal": {
             "allDay": true
@@ -967,7 +967,7 @@
           "miles": 6,
           "title": "Easy aerobic run",
           "paceKey": "easy",
-          "desc": "Run 6 miles at 9:25/mi. Let the pace slow if you cannot speak in full sentences. Start the first mile at 9:55/mi, then settle into a pace where you can speak in full sentences. If recovered and pain-free, include 4 × 15 seconds on flat ground at 7:15/mi with 75 seconds of jogging at 9:55/mi between. Strides should feel smooth at about RPE 6 out of 10. Strength A is optional after the run.",
+          "desc": "Run 6 miles at 9:25/mi. Let the pace slow if you cannot speak in full sentences. Start the first mile at 9:55/mi, then settle into a pace where you can speak in full sentences. If recovered and pain-free, include 4 × 15 seconds on flat ground at 7:15/mi with 75 seconds of jogging at 9:55/mi between. Strides should feel smooth at about RPE 6 out of 10. Do Strength A after the run if recovered. Keep 2–3 good reps in reserve.",
           "pace": "9:25/mi",
           "cal": {
             "allDay": true
@@ -993,7 +993,7 @@
           "miles": 6,
           "title": "3 continuous miles near marathon pace",
           "paceKey": "mp",
-          "desc": "Warm up for 1.5 miles at 9:25/mi. Run 3 continuous miles at 8:01/mi. Cool down for 1.5 miles at 9:25/mi. Settle in gradually and keep the last mile controlled. If still fatigued or the pace feels hard early, finish the remaining mileage at 9:25/mi if comfortable.",
+          "desc": "Warm up for 1.5 miles at 9:25/mi. Run 3 continuous miles at 8:01/mi. Cool down for 1.5 miles at 9:25/mi. Settle in gradually and keep the last mile controlled. If still fatigued or the pace feels hard early, finish the remaining mileage at 9:25/mi if comfortable. Do Strength B after the run, upper-body/core only.",
           "pace": "8:01/mi work blocks · 9:25/mi easy",
           "cal": {
             "allDay": true
@@ -1065,7 +1065,7 @@
           "miles": 6,
           "title": "Easy aerobic run",
           "paceKey": "easy",
-          "desc": "Run 6 miles at 9:25/mi. Let the pace slow if you cannot speak in full sentences. Start the first mile at 9:55/mi, then settle into a pace where you can speak in full sentences. If recovered and pain-free, include 4 × 15 seconds on flat ground at 7:15/mi with 75 seconds of jogging at 9:55/mi between. Strides should feel smooth at about RPE 6 out of 10. Strength A is optional after the run.",
+          "desc": "Run 6 miles at 9:25/mi. Let the pace slow if you cannot speak in full sentences. Start the first mile at 9:55/mi, then settle into a pace where you can speak in full sentences. If recovered and pain-free, include 4 × 15 seconds on flat ground at 7:15/mi with 75 seconds of jogging at 9:55/mi between. Strides should feel smooth at about RPE 6 out of 10. Do Strength A after the run if recovered. Keep 2–3 good reps in reserve.",
           "pace": "9:25/mi",
           "cal": {
             "allDay": true
@@ -1091,7 +1091,7 @@
           "miles": 7,
           "title": "2 × 2 miles near marathon pace",
           "paceKey": "mp",
-          "desc": "Warm up for 1.5 miles at 9:25/mi. Run 2 × 2 miles at 8:01/mi. Jog 0.5 mile at 9:55/mi between reps. Cool down for 1 mile at 9:25/mi. Use a flat loop so you can compare both reps at the same effort. If still fatigued or the pace feels hard early, finish the remaining mileage at 9:25/mi if comfortable.",
+          "desc": "Warm up for 1.5 miles at 9:25/mi. Run 2 × 2 miles at 8:01/mi. Jog 0.5 mile at 9:55/mi between reps. Cool down for 1 mile at 9:25/mi. Use a flat loop so you can compare both reps at the same effort. If still fatigued or the pace feels hard early, finish the remaining mileage at 9:25/mi if comfortable. Do Strength B after the run, upper-body/core only.",
           "pace": "8:01/mi work blocks · 9:25/mi easy",
           "cal": {
             "allDay": true
@@ -1163,7 +1163,7 @@
           "miles": 6,
           "title": "Easy aerobic run",
           "paceKey": "easy",
-          "desc": "Run 6 miles at 9:25/mi. Let the pace slow if you cannot speak in full sentences. Start the first mile at 9:55/mi, then settle into a pace where you can speak in full sentences. If recovered and pain-free, include 4 × 15 seconds on flat ground at 7:15/mi with 75 seconds of jogging at 9:55/mi between. Strides should feel smooth at about RPE 6 out of 10. Strength A is optional after the run.",
+          "desc": "Run 6 miles at 9:25/mi. Let the pace slow if you cannot speak in full sentences. Start the first mile at 9:55/mi, then settle into a pace where you can speak in full sentences. If recovered and pain-free, include 4 × 15 seconds on flat ground at 7:15/mi with 75 seconds of jogging at 9:55/mi between. Strides should feel smooth at about RPE 6 out of 10. Do Strength A after the run if recovered. Keep 2–3 good reps in reserve.",
           "pace": "9:25/mi",
           "cal": {
             "allDay": true
@@ -1189,7 +1189,7 @@
           "miles": 5,
           "title": "2 light marathon-pace miles",
           "paceKey": "mp",
-          "desc": "Warm up for 1.5 miles at 9:25/mi. Run 2 continuous miles at 8:01/mi. Cool down for 1.5 miles at 9:25/mi. Use this as a rhythm check during the cutback. If still fatigued or the pace feels hard early, finish the remaining mileage at 9:25/mi if comfortable.",
+          "desc": "Warm up for 1.5 miles at 9:25/mi. Run 2 continuous miles at 8:01/mi. Cool down for 1.5 miles at 9:25/mi. Use this as a rhythm check during the cutback. If still fatigued or the pace feels hard early, finish the remaining mileage at 9:25/mi if comfortable. Do Strength B after the run, upper-body/core only.",
           "pace": "8:01/mi work blocks · 9:25/mi easy",
           "cal": {
             "allDay": true
@@ -1261,7 +1261,7 @@
           "miles": 7,
           "title": "Easy aerobic run",
           "paceKey": "easy",
-          "desc": "Run 7 miles at 9:25/mi. Let the pace slow if you cannot speak in full sentences. Start the first mile at 9:55/mi, then settle into a pace where you can speak in full sentences. If recovered and pain-free, include 4 × 15 seconds on flat ground at 7:15/mi with 75 seconds of jogging at 9:55/mi between. Strides should feel smooth at about RPE 6 out of 10. Strength A is optional after the run.",
+          "desc": "Run 7 miles at 9:25/mi. Let the pace slow if you cannot speak in full sentences. Start the first mile at 9:55/mi, then settle into a pace where you can speak in full sentences. If recovered and pain-free, include 4 × 15 seconds on flat ground at 7:15/mi with 75 seconds of jogging at 9:55/mi between. Strides should feel smooth at about RPE 6 out of 10. Do Strength A after the run if recovered. Keep 2–3 good reps in reserve.",
           "pace": "9:25/mi",
           "cal": {
             "allDay": true
@@ -1287,7 +1287,7 @@
           "miles": 7,
           "title": "Easy run before Saturday",
           "paceKey": "easy",
-          "desc": "Run 7 miles at 9:25/mi. Let the pace slow if you cannot speak in full sentences. Keep the route flat and the effort low so your legs feel fresh on Saturday.",
+          "desc": "Run 7 miles at 9:25/mi. Let the pace slow if you cannot speak in full sentences. Keep the route flat and the effort low so your legs feel fresh on Saturday. Do Strength B after the run, upper-body/core only. Complete one light set per exercise.",
           "pace": "9:25/mi",
           "cal": {
             "allDay": true
@@ -1359,7 +1359,7 @@
           "miles": 9,
           "title": "Easy aerobic run",
           "paceKey": "easy",
-          "desc": "Run 9 miles at 9:25/mi. Let the pace slow if you cannot speak in full sentences. Start the first mile at 9:55/mi, then settle into a pace where you can speak in full sentences.",
+          "desc": "Run 9 miles at 9:25/mi. Let the pace slow if you cannot speak in full sentences. Start the first mile at 9:55/mi, then settle into a pace where you can speak in full sentences. Strength A is optional after the run. Do one light set per exercise if recovered.",
           "pace": "9:25/mi",
           "cal": {
             "allDay": true
@@ -1457,7 +1457,7 @@
           "miles": 5,
           "title": "Easy aerobic run",
           "paceKey": "easy",
-          "desc": "Run 5 miles at 9:25/mi. Let the pace slow if you cannot speak in full sentences. Start the first mile at 9:55/mi, then settle into a pace where you can speak in full sentences. Keep the last mile easy and skip heavy lifting.",
+          "desc": "Run 5 miles at 9:25/mi. Let the pace slow if you cannot speak in full sentences. Start the first mile at 9:55/mi, then settle into a pace where you can speak in full sentences. Keep the last mile easy and skip heavy lifting. Strength A is optional after the run. Do one light set per exercise if recovered.",
           "pace": "9:25/mi",
           "cal": {
             "allDay": true
@@ -1555,7 +1555,7 @@
           "miles": 4,
           "title": "Easy aerobic run",
           "paceKey": "easy",
-          "desc": "Run 4 miles at 9:25/mi. Let the pace slow if you cannot speak in full sentences. Start the first mile at 9:55/mi, then settle into a pace where you can speak in full sentences. Keep the last mile easy and skip heavy lifting.",
+          "desc": "Run 4 miles at 9:25/mi. Let the pace slow if you cannot speak in full sentences. Start the first mile at 9:55/mi, then settle into a pace where you can speak in full sentences. Keep the last mile easy and skip heavy lifting. Strength A is optional after the run. Do one light set per exercise if recovered.",
           "pace": "9:25/mi",
           "cal": {
             "allDay": true

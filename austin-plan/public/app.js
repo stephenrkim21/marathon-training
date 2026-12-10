@@ -157,14 +157,22 @@ async function load(){
  const localDate=today();
  const current=plan.weeks.find(w=>w.start<=localDate&&localDate<=w.end);
  const scheduledToday=current?.days.find(day=>day.date===localDate);
- const completedToday=runs.filter(run=>run.date===localDate);
+ const completedDate=[...runs,...workouts].reduce((latest,entry)=>
+  entry.date<=localDate&&entry.date>latest?entry.date:latest,'');
+ const completedCards=completedDate?[
+  ...runs.filter(run=>run.date===completedDate).map(run=>activity(run,true)),
+  ...(workoutsByDate.get(completedDate)??[]).map(workout=>activity(workout,false)),
+ ]:[];
+ const completedSection=completedCards.length?`<section class="today-completed" aria-labelledby="todayCompletedTitle">
+  <h4 id="todayCompletedTitle">${completedDate===localDate?'Completed today':`Latest completed workouts · ${esc(dateLabel(completedDate))}`}</h4>
+  ${completedCards.join('')}
+ </section>`:'';
  const date=$('todayDate');
  date.dateTime=localDate;
  date.textContent=new Date(localDate+'T12:00:00').toLocaleDateString('en-US',{weekday:'long',month:'short',day:'numeric'});
  const todayCard=$('todayWorkout');
  const detailsOpen=todayCard.querySelector('details')?.open??false;
- const completedMiles=miles(totals(completedToday).distance).toFixed(2);
- const status=completedToday.length?`${completedMiles} mi logged in Garmin`:scheduledToday?.miles?'Scheduled run':'Recovery';
+ const status=scheduledToday?.miles?'Scheduled run':'Recovery';
  if(scheduledToday){
   const paceTarget=scheduledToday.pace?.match(/\d+:\d{2}\/mi/)?.[0];
   const paceLabel=paceTarget?(scheduledToday.type==='quality'?'Work pace':scheduledToday.pace.includes('optional reps')?'Easy pace':'Target pace'):'Effort';
@@ -180,7 +188,7 @@ async function load(){
     ${renderWorkouts(scheduledToday,scheduledToday.trainingWeek,plan.strength)}
    </details>
    <button id="todayJump" class="today-jump" type="button">Open in training plan <span aria-hidden="true">↓</span></button>
-  </div>`;
+  </div>${completedSection}`;
   $('todayJump').onclick=()=>{
    setTrainingView('weeks');
    const day=$(`day-${localDate}`);
@@ -190,7 +198,7 @@ async function load(){
    day.focus({preventScroll:true});
   };
  }else{
-  todayCard.textContent='No workout is scheduled for today.';
+  todayCard.innerHTML=`<p>No workout is scheduled for today.</p>${completedSection}`;
  }
  currentWeekNumber=current?.week??null;
  const weekRuns=current?runs.filter(r=>r.date>=current.start&&r.date<=current.end):[];
