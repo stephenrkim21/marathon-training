@@ -62,7 +62,7 @@
         11,
         14
       ],
-      "blurb": "Four easy running days per week; only light marathon-pace work when recovered. Build gradually from completed long runs."
+      "blurb": "Four easy running days per week; only light marathon-pace work when recovered. Build toward an 18-mile conditional long run January 23 based on prior completed runs."
     },
     {
       "name": "Taper",
@@ -73,7 +73,7 @@
       "blurb": "Three weeks of reduced mileage and extra rest; short optional goal-pace practice."
     }
   ],
-  "status": "Revised December 23: 3:50 Austin Marathon goal on February 14, 2027 (8:46/mi). Prioritize recovery and four runs per week; planned peak 31 miles with a conditional long run up to 16 miles, only when recent training and recovery support it. No catch-up mileage. Reassess January 17; finishing healthy comes first.",
+  "status": "Revised December 23: 3:50 Austin Marathon goal on February 14, 2027 (8:46/mi). Recover first; Saturday December 26 is a conditional 13-mile long run. Four runs per week when recovered, with an 18-mile conditional peak long run January 23 and 33-mile planned peak week. No catch-up mileage. Reassess January 17; finishing healthy comes first.",
   "weeks": [
     {
       "week": 1,
@@ -944,7 +944,7 @@
       "start": "2026-12-21",
       "end": "2026-12-27",
       "phase": "Build endurance",
-      "total": 19,
+      "total": 27,
       "cutback": true,
       "days": [
         {
@@ -976,26 +976,26 @@
         {
           "date": "2026-12-23",
           "dow": 2,
-          "type": "rest",
-          "miles": 0,
-          "title": "Recovery reset",
-          "paceKey": null,
-          "pace": "Rest",
-          "desc": "Take today completely off. Sleep, hydrate, eat normally, and recover. Do not make up missed mileage.",
-          "cal": null
+          "type": "easy",
+          "miles": 3,
+          "title": "Optional easy recovery run",
+          "paceKey": "easy",
+          "pace": "9:30–10:30/mi · conversational",
+          "desc": "If you feel physically recovered, run up to 3 easy miles at a full-sentence conversational effort. If you are still unusually tired, take today off. Do not make up Monday or Tuesday's missed miles or add speed work.",
+          "cal": {
+            "allDay": true
+          }
         },
         {
           "date": "2026-12-24",
           "dow": 3,
-          "type": "easy",
-          "miles": 3,
-          "title": "Optional easy run",
-          "paceKey": "easy",
-          "pace": "9:30–10:30/mi · conversational",
-          "desc": "Run 3 miles at an easy, full-sentence conversational effort. Slow down or take walk breaks as needed. If fatigue persists, shorten or rest rather than making up mileage. Skip if still tired; no strides or lifting.",
-          "cal": {
-            "allDay": true
-          }
+          "type": "rest",
+          "miles": 0,
+          "title": "Rest before Saturday",
+          "paceKey": null,
+          "pace": "Rest",
+          "desc": "Take the day off to recover. Gentle mobility or a relaxed walk are optional.",
+          "cal": null
         },
         {
           "date": "2026-12-25",
@@ -1005,21 +1005,22 @@
           "title": "Christmas rest",
           "paceKey": null,
           "pace": "Rest",
-          "desc": "Enjoy Christmas and take the day off.",
+          "desc": "Enjoy Christmas and rest before Saturday. Do not make up missed mileage.",
           "cal": null
         },
         {
           "date": "2026-12-26",
           "dow": 5,
-          "type": "easy",
-          "miles": 5,
-          "title": "Easy recovery run",
-          "paceKey": "easy",
-          "pace": "9:30–10:30/mi · conversational",
-          "desc": "Run 5 miles at an easy, full-sentence conversational effort. Slow down or take walk breaks as needed. If fatigue persists, shorten or rest rather than making up mileage. Reduce to 3 miles or rest if still tired.",
+          "type": "long",
+          "miles": 13,
+          "title": "13-mile long run (conditional)",
+          "paceKey": "long",
+          "pace": "9:45–10:30/mi · conversational",
+          "desc": "Run up to 13 miles at conversational effort, including walk breaks if needed. Only attempt 13 if you've recently completed 11–12 miles comfortably and fatigue has resolved. Otherwise run your last comfortably completed long-run distance or shorter (8–10 miles if that is the recent comfortable distance); rest if unusually tired. Progress 1 mile beyond recent comfortable distance, or up to 2 miles only after consistent weeks and a low-fatigue check-in. Keep hills easy, use familiar fueling, and stop at 3 hours or earlier if needed.",
           "cal": {
             "allDay": true
-          }
+          },
+          "maxDurationMinutes": 180
         },
         {
           "date": "2026-12-27",
@@ -1039,7 +1040,7 @@
       "start": "2026-12-28",
       "end": "2027-01-03",
       "phase": "Marathon preparation",
-      "total": 19,
+      "total": 21,
       "cutback": false,
       "days": [
         {
@@ -1107,11 +1108,11 @@
           "date": "2027-01-02",
           "dow": 5,
           "type": "long",
-          "miles": 8,
-          "title": "Easy long run",
+          "miles": 10,
+          "title": "Easy cutback long run",
           "paceKey": "long",
-          "pace": "9:45–10:45/mi · conversational",
-          "desc": "Run up to 8 miles easy only if recovery and recent long runs support it. Do not exceed your longest comfortable recent long run by more than 1 mile (up to 2 only after consistent weeks and a low-fatigue check-in). Keep hills conversational, practice familiar fueling, and stop at 3 hours or sooner if tired. Keep travel week flexible. Skip a run rather than stacking workouts.",
+          "pace": "9:45–10:30/mi · conversational",
+          "desc": "Run up to 10 miles at conversational effort, including walk breaks if needed. Travel-week cutback. If 13 miles on December 26 was not comfortable, shorten this run to the last comfortable distance or rest. Progress 1 mile beyond recent comfortable distance, or up to 2 miles only after consistent weeks and a low-fatigue check-in. Keep hills easy, use familiar fueling, and stop at 3 hours or earlier if needed.",
           "cal": {
             "allDay": true
           },
@@ -1135,7 +1136,7 @@
       "start": "2027-01-04",
       "end": "2027-01-10",
       "phase": "Marathon preparation",
-      "total": 23,
+      "total": 27,
       "cutback": false,
       "days": [
         {
@@ -1203,11 +1204,11 @@
           "date": "2027-01-09",
           "dow": 5,
           "type": "long",
-          "miles": 10,
-          "title": "Easy long run",
+          "miles": 14,
+          "title": "14-mile long run (conditional)",
           "paceKey": "long",
-          "pace": "9:45–10:45/mi · conversational",
-          "desc": "Run up to 10 miles easy only if recovery and recent long runs support it. Do not exceed your longest comfortable recent long run by more than 1 mile (up to 2 only after consistent weeks and a low-fatigue check-in). Keep hills conversational, practice familiar fueling, and stop at 3 hours or sooner if tired. Keep all miles easy; optional light strength after Tuesday only if recovered.",
+          "pace": "9:45–10:30/mi · conversational",
+          "desc": "Run up to 14 miles at conversational effort, including walk breaks if needed. Only advance toward 14 if your 13-mile run was comfortable and recovery is normal; otherwise repeat or shorten. Progress 1 mile beyond recent comfortable distance, or up to 2 miles only after consistent weeks and a low-fatigue check-in. Keep hills easy, use familiar fueling, and stop at 3 hours or earlier if needed.",
           "cal": {
             "allDay": true
           },
@@ -1231,7 +1232,7 @@
       "start": "2027-01-11",
       "end": "2027-01-17",
       "phase": "Marathon preparation",
-      "total": 26,
+      "total": 30,
       "cutback": false,
       "days": [
         {
@@ -1299,11 +1300,11 @@
           "date": "2027-01-16",
           "dow": 5,
           "type": "long",
-          "miles": 12,
-          "title": "Easy long run",
+          "miles": 16,
+          "title": "16-mile long run (conditional)",
           "paceKey": "long",
-          "pace": "9:45–10:45/mi · conversational",
-          "desc": "Run up to 12 miles easy only if recovery and recent long runs support it. Do not exceed your longest comfortable recent long run by more than 1 mile (up to 2 only after consistent weeks and a low-fatigue check-in). Keep hills conversational, practice familiar fueling, and stop at 3 hours or sooner if tired. Optional controlled goal-pace blocks on Thursday if recovered.",
+          "pace": "9:45–10:30/mi · conversational",
+          "desc": "Run up to 16 miles at conversational effort, including walk breaks if needed. Only go toward 16 after a comfortably completed 14-mile run and good recovery. Otherwise repeat the last comfortable distance or shorten. Progress 1 mile beyond recent comfortable distance, or up to 2 miles only after consistent weeks and a low-fatigue check-in. Keep hills easy, use familiar fueling, and stop at 3 hours or earlier if needed.",
           "cal": {
             "allDay": true
           },
@@ -1327,7 +1328,7 @@
       "start": "2027-01-18",
       "end": "2027-01-24",
       "phase": "Marathon preparation",
-      "total": 31,
+      "total": 33,
       "cutback": false,
       "days": [
         {
@@ -1395,11 +1396,11 @@
           "date": "2027-01-23",
           "dow": 5,
           "type": "long",
-          "miles": 16,
-          "title": "Easy long run",
+          "miles": 18,
+          "title": "18-mile peak long run (conditional)",
           "paceKey": "long",
-          "pace": "9:45–10:45/mi · conversational",
-          "desc": "Run up to 16 miles easy only if recovery and recent long runs support it. Do not exceed your longest comfortable recent long run by more than 1 mile (up to 2 only after consistent weeks and a low-fatigue check-in). Keep hills conversational, practice familiar fueling, and stop at 3 hours or sooner if tired. 16 is a ceiling, not a target to force. Only go beyond 14 if a recent 14-mile run was comfortable and you are recovered; otherwise cap at 12–14 or shorter.",
+          "pace": "9:45–10:30/mi · conversational",
+          "desc": "Run up to 18 miles at conversational effort, including walk breaks if needed. 18 is the goal, not an obligation. Attempt it only after a comfortably completed 16-mile long run and good recovery. Otherwise repeat or shorten the last comfortable long run; never force 18 or 20. Progress 1 mile beyond recent comfortable distance, or up to 2 miles only after consistent weeks and a low-fatigue check-in. Keep hills easy, use familiar fueling, and stop at 3 hours or earlier if needed.",
           "cal": {
             "allDay": true
           },
@@ -1423,7 +1424,7 @@
       "start": "2027-01-25",
       "end": "2027-01-31",
       "phase": "Taper",
-      "total": 21,
+      "total": 23,
       "cutback": true,
       "days": [
         {
@@ -1491,11 +1492,11 @@
           "date": "2027-01-30",
           "dow": 5,
           "type": "long",
-          "miles": 10,
-          "title": "Easy long run",
+          "miles": 12,
+          "title": "Taper long run",
           "paceKey": "long",
-          "pace": "9:45–10:45/mi · conversational",
-          "desc": "Run up to 10 miles easy only if recovery and recent long runs support it. Do not exceed your longest comfortable recent long run by more than 1 mile (up to 2 only after consistent weeks and a low-fatigue check-in). Keep hills conversational, practice familiar fueling, and stop at 3 hours or sooner if tired. Taper: prioritize recovery; no fast finish.",
+          "pace": "9:45–10:30/mi · conversational",
+          "desc": "Run up to 12 miles at conversational effort, including walk breaks if needed. Taper and recovery take priority. Shorten to 8–10 miles if your peak long run was shorter or tiring. Progress 1 mile beyond recent comfortable distance, or up to 2 miles only after consistent weeks and a low-fatigue check-in. Keep hills easy, use familiar fueling, and stop at 3 hours or earlier if needed.",
           "cal": {
             "allDay": true
           },
@@ -1519,7 +1520,7 @@
       "start": "2027-02-01",
       "end": "2027-02-07",
       "phase": "Taper",
-      "total": 15,
+      "total": 17,
       "cutback": true,
       "days": [
         {
@@ -1587,11 +1588,11 @@
           "date": "2027-02-06",
           "dow": 5,
           "type": "long",
-          "miles": 6,
-          "title": "Easy long run",
+          "miles": 8,
+          "title": "Final taper long run",
           "paceKey": "long",
-          "pace": "9:45–10:45/mi · conversational",
-          "desc": "Run up to 6 miles easy only if recovery and recent long runs support it. Do not exceed your longest comfortable recent long run by more than 1 mile (up to 2 only after consistent weeks and a low-fatigue check-in). Keep hills conversational, practice familiar fueling, and stop at 3 hours or sooner if tired. Taper: short and comfortable; rest if fatigue returns.",
+          "pace": "9:45–10:30/mi · conversational",
+          "desc": "Run up to 8 miles at conversational effort, including walk breaks if needed. Keep it entirely easy; shorten to 5–6 miles or rest if fatigue persists. Progress 1 mile beyond recent comfortable distance, or up to 2 miles only after consistent weeks and a low-fatigue check-in. Keep hills easy, use familiar fueling, and stop at 3 hours or earlier if needed.",
           "cal": {
             "allDay": true
           },
@@ -1710,7 +1711,7 @@
     "A": "Strength A after Tuesday: split squat 6–8/side, push-up 6–12, single-leg glute bridge 8–12/side, straight-knee calf raise 10–15/side, side plank 20–30 sec/side. Optional one light set if fully recovered; avoid soreness and never lift to failure.",
     "B": "Strength B: optional upper-body/core only, row or assisted pull-up 6–12, dead bug 6–8/side, side plank 20–30 sec/side. One light set only if recovered; skip during taper if tired."
   },
-  "progressionRule": "Recovery first: run four days per week when comfortable. Repeat or reduce the last well-tolerated week if fatigue persists. Do not catch up. Advance long runs only by 1 mile beyond recent comfortable distance, or 2 miles after strong consistency and a low-fatigue check-in. Cap at 3 hours; 16 miles is a conditional ceiling, not a requirement. Begin taper January 25.",
+  "progressionRule": "Recovery first: run four days per week when comfortable. Repeat or reduce the last well-tolerated week if fatigue persists. Do not catch up. Saturday December 26 is a conditional 13-mile long run only after a comfortable recent 11–12 mile run. Advance long runs only by 1 mile beyond recent comfortable distance, or 2 miles after strong consistency and a low-fatigue check-in. Cap long runs at 3 hours; 18 miles is a conditional target, not a requirement. Begin taper January 25.",
   "sources": [
     "https://www.halhigdon.com/training-programs/marathon-training/novice-1-marathon/",
     "https://www.nhs.uk/live-well/exercise/how-to-improve-strength-flexibility/",
@@ -1718,7 +1719,7 @@
     "https://www.ausport.gov.au/ais/nutrition/supplements/group_a/sports-foods2/sports-gels",
     "https://www.halhigdon.com/training-programs/marathon-training/intermediate-1-marathon/"
   ],
-  "version": "stephen-350-2026-12-23-recovery",
+  "version": "stephen-350-2026-12-23-13mi-18mi-peak",
   "qualityRule": "Goal-pace work is optional and only when recovered; substitute easy running or rest. Warm-ups, recovery jogs and cool-downs count toward total mileage.",
   "longRunProgression": {
     "readyStepMiles": 2,
@@ -1738,7 +1739,7 @@
     {
       "date": "2027-01-17",
       "title": "3:50 readiness review",
-      "review": "Assess recent Garmin mileage, longest comfortable run, and whether fatigue has resolved. If not adequately prepared, shift toward a comfortable finish or reconsider racing; no catch-up mileage."
+      "review": "Assess recent Garmin mileage, longest comfortable run, and whether fatigue has resolved. Aim for 18 miles January 23 only after a comfortable 16-mile run and normal recovery. If not adequately prepared, shorten the peak long run and shift toward a comfortable finish or reconsider racing; no catch-up mileage."
     }
   ],
   "racePreparation": {
