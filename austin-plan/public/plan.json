@@ -3,32 +3,32 @@
   "race": {
     "name": "Austin Marathon",
     "date": "2027-02-14",
-    "goal": "3:30:00"
+    "goal": "3:50:00"
   },
   "paces": {
-    "Recovery": "9:55/mi flat target",
-    "Easy": "9:25/mi flat target",
-    "Long run": "9:35/mi flat target",
-    "Marathon": "8:01/mi race target. Pace hills by effort.",
-    "Threshold": "Use the prescribed work-block pace and keep the effort controlled.",
-    "Interval": "Relaxed 15-second strides near 7:15/mi on flat ground, with full easy jog recoveries."
+    "Recovery": "10:00–10:45/mi or slower by feel",
+    "Easy": "9:30–10:30/mi; full-sentence conversation",
+    "Long run": "9:45–10:45/mi; easy effort, hills by feel",
+    "Marathon": "8:46/mi race target; adjust on hills and for recovery.",
+    "Threshold": "No threshold sessions required in this revised block.",
+    "Interval": "Optional relaxed strides only when recovered; no hard intervals."
   },
   "paceRanges": {
     "recovery": [
-      580,
+      600,
       645
     ],
     "easy": [
-      555,
-      615
+      570,
+      630
     ],
     "long": [
-      565,
-      620
+      585,
+      645
     ],
     "mp": [
-      481,
-      488
+      526,
+      535
     ]
   },
   "phases": [
@@ -54,7 +54,7 @@
         7,
         10
       ],
-      "blurb": "Build toward five run days per week with controlled marathon-pace progression."
+      "blurb": "Build consistency through December 22, then prioritize recovery during the holiday week."
     },
     {
       "name": "Marathon preparation",
@@ -62,7 +62,7 @@
         11,
         14
       ],
-      "blurb": "Practice race fueling and pacing. Build toward a conditional 50-mile peak with extra easy weekday miles."
+      "blurb": "Four easy running days per week; only light marathon-pace work when recovered. Build gradually from completed long runs."
     },
     {
       "name": "Taper",
@@ -70,10 +70,10 @@
         15,
         17
       ],
-      "blurb": "Three weeks of reduced mileage with brief marathon-pace practice and fresher legs for race day."
+      "blurb": "Three weeks of reduced mileage and extra rest; short optional goal-pace practice."
     }
   ],
-  "status": "3:30 Austin Marathon goal on February 14, 2027. Build toward a conditional 50-mile week with a 20-mile rolling long run on January 23 and an 18-mile fallback. Taper to 30, 22 and 9 pre-race miles.",
+  "status": "Revised December 23: 3:50 Austin Marathon goal on February 14, 2027 (8:46/mi). Prioritize recovery and four runs per week; planned peak 31 miles with a conditional long run up to 16 miles, only when recent training and recovery support it. No catch-up mileage. Reassess January 17; finishing healthy comes first.",
   "weeks": [
     {
       "week": 1,
@@ -944,8 +944,8 @@
       "start": "2026-12-21",
       "end": "2026-12-27",
       "phase": "Build endurance",
-      "total": 35,
-      "cutback": false,
+      "total": 19,
+      "cutback": true,
       "days": [
         {
           "date": "2026-12-21",
@@ -976,25 +976,23 @@
         {
           "date": "2026-12-23",
           "dow": 2,
-          "type": "easy",
-          "miles": 4,
-          "title": "Easy mileage",
-          "paceKey": "easy",
-          "desc": "Run 4 miles at 9:25/mi. Let the pace slow if you cannot speak in full sentences. Keep your cadence relaxed and let the pace drift slower uphill. Finish as easily as you started.",
-          "pace": "9:25/mi",
-          "cal": {
-            "allDay": true
-          }
+          "type": "rest",
+          "miles": 0,
+          "title": "Recovery reset",
+          "paceKey": null,
+          "pace": "Rest",
+          "desc": "Take today completely off. Sleep, hydrate, eat normally, and recover. Do not make up missed mileage.",
+          "cal": null
         },
         {
           "date": "2026-12-24",
           "dow": 3,
-          "type": "quality",
-          "miles": 6,
-          "title": "3 continuous miles near marathon pace",
-          "paceKey": "mp",
-          "desc": "Warm up for 1.5 miles at 9:25/mi. Run 3 continuous miles at 8:01/mi. Cool down for 1.5 miles at 9:25/mi. Settle in gradually and keep the last mile controlled. If still fatigued or the pace feels hard early, finish the remaining mileage at 9:25/mi if comfortable. Do Strength B after the run, upper-body/core only.",
-          "pace": "8:01/mi work blocks · 9:25/mi easy",
+          "type": "easy",
+          "miles": 3,
+          "title": "Optional easy run",
+          "paceKey": "easy",
+          "pace": "9:30–10:30/mi · conversational",
+          "desc": "Run 3 miles at an easy, full-sentence conversational effort. Slow down or take walk breaks as needed. If fatigue persists, shorten or rest rather than making up mileage. Skip if still tired; no strides or lifting.",
           "cal": {
             "allDay": true
           }
@@ -1004,35 +1002,34 @@
           "dow": 4,
           "type": "rest",
           "miles": 0,
-          "title": "Rest before the long run",
+          "title": "Christmas rest",
           "paceKey": null,
-          "desc": "Run 0 miles. Optional 15–20 minute walk at RPE 1–2 out of 10. Set out your shoes, water and familiar fuel for Saturday.",
           "pace": "Rest",
+          "desc": "Enjoy Christmas and take the day off.",
           "cal": null
         },
         {
           "date": "2026-12-26",
           "dow": 5,
-          "type": "long",
-          "miles": 14,
-          "title": "Easy long run",
-          "paceKey": "long",
-          "desc": "Run 14 miles at 9:35/mi on flat sections. Start the first 2 miles at 9:55/mi. Keep climbs conversational and let the splits vary. Practice your familiar race fueling on a rolling route. Stop at 3 hours. If you are still fatigued, repeat your last comfortably completed long run.",
-          "pace": "9:35/mi",
+          "type": "easy",
+          "miles": 5,
+          "title": "Easy recovery run",
+          "paceKey": "easy",
+          "pace": "9:30–10:30/mi · conversational",
+          "desc": "Run 5 miles at an easy, full-sentence conversational effort. Slow down or take walk breaks as needed. If fatigue persists, shorten or rest rather than making up mileage. Reduce to 3 miles or rest if still tired.",
           "cal": {
             "allDay": true
-          },
-          "maxDurationMinutes": 180
+          }
         },
         {
           "date": "2026-12-27",
           "dow": 6,
           "type": "rest",
           "miles": 0,
-          "title": "Rest after the long run",
+          "title": "Rest and reassess",
           "paceKey": null,
-          "desc": "Run 0 miles. Optional 15–25 minute relaxed walk. Check how your legs feel on stairs and use Monday as rest if walking still feels unusually hard.",
           "pace": "Rest",
+          "desc": "Check how your energy and legs feel before starting next week.",
           "cal": null
         }
       ]
@@ -1042,18 +1039,18 @@
       "start": "2026-12-28",
       "end": "2027-01-03",
       "phase": "Marathon preparation",
-      "total": 38,
+      "total": 19,
       "cutback": false,
       "days": [
         {
           "date": "2026-12-28",
           "dow": 0,
           "type": "easy",
-          "miles": 5,
-          "title": "Recovery run",
-          "paceKey": "recovery",
-          "desc": "Run 5 miles at 9:55/mi. Let the pace slow if you cannot speak in full sentences. Use a flat route and start at 9:55/mi for the first mile. Keep it at RPE 2 out of 10.",
-          "pace": "9:55/mi",
+          "miles": 3,
+          "title": "Easy run",
+          "paceKey": "easy",
+          "pace": "9:30–10:30/mi · conversational",
+          "desc": "Run 3 miles at an easy, full-sentence conversational effort. Slow down or take walk breaks as needed. If fatigue persists, shorten or rest rather than making up mileage.",
           "cal": {
             "allDay": true
           }
@@ -1062,11 +1059,11 @@
           "date": "2026-12-29",
           "dow": 1,
           "type": "easy",
-          "miles": 6,
-          "title": "Easy aerobic run",
+          "miles": 4,
+          "title": "Easy run",
           "paceKey": "easy",
-          "desc": "Run 6 miles at 9:25/mi. Let the pace slow if you cannot speak in full sentences. Start the first mile at 9:55/mi, then settle into a pace where you can speak in full sentences. If recovered and pain-free, include 4 × 15 seconds on flat ground at 7:15/mi with 75 seconds of jogging at 9:55/mi between. Strides should feel smooth at about RPE 6 out of 10. Do Strength A after the run if recovered. Keep 2–3 good reps in reserve.",
-          "pace": "9:25/mi",
+          "pace": "9:30–10:30/mi · conversational",
+          "desc": "Run 4 miles at an easy, full-sentence conversational effort. Slow down or take walk breaks as needed. If fatigue persists, shorten or rest rather than making up mileage.",
           "cal": {
             "allDay": true
           }
@@ -1074,25 +1071,23 @@
         {
           "date": "2026-12-30",
           "dow": 2,
-          "type": "easy",
-          "miles": 5,
-          "title": "Easy mileage",
-          "paceKey": "easy",
-          "desc": "Run 5 miles at 9:25/mi. Let the pace slow if you cannot speak in full sentences. Keep your cadence relaxed and let the pace drift slower uphill. Finish as easily as you started.",
-          "pace": "9:25/mi",
-          "cal": {
-            "allDay": true
-          }
+          "type": "rest",
+          "miles": 0,
+          "title": "Rest",
+          "paceKey": null,
+          "pace": "Rest",
+          "desc": "Rest. A gentle walk or mobility is optional if it feels good. Do not make up missed mileage.",
+          "cal": null
         },
         {
           "date": "2026-12-31",
           "dow": 3,
-          "type": "quality",
-          "miles": 7,
-          "title": "2 × 2 miles near marathon pace",
-          "paceKey": "mp",
-          "desc": "Warm up for 1.5 miles at 9:25/mi. Run 2 × 2 miles at 8:01/mi. Jog 0.5 mile at 9:55/mi between reps. Cool down for 1 mile at 9:25/mi. Use a flat loop so you can compare both reps at the same effort. If still fatigued or the pace feels hard early, finish the remaining mileage at 9:25/mi if comfortable. Do Strength B after the run, upper-body/core only.",
-          "pace": "8:01/mi work blocks · 9:25/mi easy",
+          "type": "easy",
+          "miles": 4,
+          "title": "Easy run",
+          "paceKey": "easy",
+          "pace": "9:30–10:30/mi · conversational",
+          "desc": "Run 4 miles at an easy, full-sentence conversational effort. Slow down or take walk breaks as needed. If fatigue persists, shorten or rest rather than making up mileage. Keep travel week flexible. Skip a run rather than stacking workouts.",
           "cal": {
             "allDay": true
           }
@@ -1102,21 +1097,21 @@
           "dow": 4,
           "type": "rest",
           "miles": 0,
-          "title": "Rest before the long run",
+          "title": "Rest",
           "paceKey": null,
-          "desc": "Run 0 miles. Optional 15–20 minute walk at RPE 1–2 out of 10. Set out your shoes, water and familiar fuel for Saturday.",
           "pace": "Rest",
+          "desc": "Rest. A gentle walk or mobility is optional if it feels good. Do not make up missed mileage.",
           "cal": null
         },
         {
           "date": "2027-01-02",
           "dow": 5,
           "type": "long",
-          "miles": 15,
+          "miles": 8,
           "title": "Easy long run",
           "paceKey": "long",
-          "desc": "Run 15 miles at 9:35/mi on flat sections. Start the first 2 miles at 9:55/mi. Keep climbs conversational and let the splits vary. Practice your familiar race fueling on a rolling route. Stop at 3 hours. If you are still fatigued, repeat your last comfortably completed long run.",
-          "pace": "9:35/mi",
+          "pace": "9:45–10:45/mi · conversational",
+          "desc": "Run up to 8 miles easy only if recovery and recent long runs support it. Do not exceed your longest comfortable recent long run by more than 1 mile (up to 2 only after consistent weeks and a low-fatigue check-in). Keep hills conversational, practice familiar fueling, and stop at 3 hours or sooner if tired. Keep travel week flexible. Skip a run rather than stacking workouts.",
           "cal": {
             "allDay": true
           },
@@ -1127,10 +1122,10 @@
           "dow": 6,
           "type": "rest",
           "miles": 0,
-          "title": "Rest after the long run",
+          "title": "Rest after long run",
           "paceKey": null,
-          "desc": "Run 0 miles. Optional 15–25 minute relaxed walk. Check how your legs feel on stairs and use Monday as rest if walking still feels unusually hard.",
           "pace": "Rest",
+          "desc": "Rest. A gentle walk or mobility is optional if it feels good. Do not make up missed mileage.",
           "cal": null
         }
       ]
@@ -1140,18 +1135,18 @@
       "start": "2027-01-04",
       "end": "2027-01-10",
       "phase": "Marathon preparation",
-      "total": 33,
-      "cutback": true,
+      "total": 23,
+      "cutback": false,
       "days": [
         {
           "date": "2027-01-04",
           "dow": 0,
           "type": "easy",
-          "miles": 5,
-          "title": "Recovery run",
-          "paceKey": "recovery",
-          "desc": "Run 5 miles at 9:55/mi. Let the pace slow if you cannot speak in full sentences. Use a flat route and start at 9:55/mi for the first mile. Keep it at RPE 2 out of 10.",
-          "pace": "9:55/mi",
+          "miles": 4,
+          "title": "Easy run",
+          "paceKey": "easy",
+          "pace": "9:30–10:30/mi · conversational",
+          "desc": "Run 4 miles at an easy, full-sentence conversational effort. Slow down or take walk breaks as needed. If fatigue persists, shorten or rest rather than making up mileage.",
           "cal": {
             "allDay": true
           }
@@ -1160,11 +1155,11 @@
           "date": "2027-01-05",
           "dow": 1,
           "type": "easy",
-          "miles": 6,
-          "title": "Easy aerobic run",
+          "miles": 5,
+          "title": "Easy run",
           "paceKey": "easy",
-          "desc": "Run 6 miles at 9:25/mi. Let the pace slow if you cannot speak in full sentences. Start the first mile at 9:55/mi, then settle into a pace where you can speak in full sentences. If recovered and pain-free, include 4 × 15 seconds on flat ground at 7:15/mi with 75 seconds of jogging at 9:55/mi between. Strides should feel smooth at about RPE 6 out of 10. Do Strength A after the run if recovered. Keep 2–3 good reps in reserve.",
-          "pace": "9:25/mi",
+          "pace": "9:30–10:30/mi · conversational",
+          "desc": "Run 5 miles at an easy, full-sentence conversational effort. Slow down or take walk breaks as needed. If fatigue persists, shorten or rest rather than making up mileage. Strength A is optional after the run if fully recovered; one light set, no soreness.",
           "cal": {
             "allDay": true
           }
@@ -1172,25 +1167,23 @@
         {
           "date": "2027-01-06",
           "dow": 2,
-          "type": "easy",
-          "miles": 4,
-          "title": "Easy mileage",
-          "paceKey": "easy",
-          "desc": "Run 4 miles at 9:25/mi. Let the pace slow if you cannot speak in full sentences. Keep your cadence relaxed and let the pace drift slower uphill. Finish as easily as you started.",
-          "pace": "9:25/mi",
-          "cal": {
-            "allDay": true
-          }
+          "type": "rest",
+          "miles": 0,
+          "title": "Rest",
+          "paceKey": null,
+          "pace": "Rest",
+          "desc": "Rest. A gentle walk or mobility is optional if it feels good. Do not make up missed mileage.",
+          "cal": null
         },
         {
           "date": "2027-01-07",
           "dow": 3,
-          "type": "quality",
-          "miles": 5,
-          "title": "2 light marathon-pace miles",
-          "paceKey": "mp",
-          "desc": "Warm up for 1.5 miles at 9:25/mi. Run 2 continuous miles at 8:01/mi. Cool down for 1.5 miles at 9:25/mi. Use this as a rhythm check during the cutback. If still fatigued or the pace feels hard early, finish the remaining mileage at 9:25/mi if comfortable. Do Strength B after the run, upper-body/core only.",
-          "pace": "8:01/mi work blocks · 9:25/mi easy",
+          "type": "easy",
+          "miles": 4,
+          "title": "Easy run",
+          "paceKey": "easy",
+          "pace": "9:30–10:30/mi · conversational",
+          "desc": "Run 4 miles at an easy, full-sentence conversational effort. Slow down or take walk breaks as needed. If fatigue persists, shorten or rest rather than making up mileage.",
           "cal": {
             "allDay": true
           }
@@ -1200,21 +1193,21 @@
           "dow": 4,
           "type": "rest",
           "miles": 0,
-          "title": "Rest before the long run",
+          "title": "Rest",
           "paceKey": null,
-          "desc": "Run 0 miles. Optional 15–20 minute walk at RPE 1–2 out of 10. Set out your shoes, water and familiar fuel for Saturday.",
           "pace": "Rest",
+          "desc": "Rest. A gentle walk or mobility is optional if it feels good. Do not make up missed mileage.",
           "cal": null
         },
         {
           "date": "2027-01-09",
           "dow": 5,
           "type": "long",
-          "miles": 13,
+          "miles": 10,
           "title": "Easy long run",
           "paceKey": "long",
-          "desc": "Run 13 miles at 9:35/mi on flat sections. Start the first 2 miles at 9:55/mi. Keep climbs conversational and let the splits vary. Practice your familiar race fueling on a rolling route. Stop at 3 hours. If you are still fatigued, repeat your last comfortably completed long run.",
-          "pace": "9:35/mi",
+          "pace": "9:45–10:45/mi · conversational",
+          "desc": "Run up to 10 miles easy only if recovery and recent long runs support it. Do not exceed your longest comfortable recent long run by more than 1 mile (up to 2 only after consistent weeks and a low-fatigue check-in). Keep hills conversational, practice familiar fueling, and stop at 3 hours or sooner if tired. Keep all miles easy; optional light strength after Tuesday only if recovered.",
           "cal": {
             "allDay": true
           },
@@ -1225,10 +1218,10 @@
           "dow": 6,
           "type": "rest",
           "miles": 0,
-          "title": "Rest after the long run",
+          "title": "Rest after long run",
           "paceKey": null,
-          "desc": "Run 0 miles. Optional 15–25 minute relaxed walk. Check how your legs feel on stairs and use Monday as rest if walking still feels unusually hard.",
           "pace": "Rest",
+          "desc": "Rest. A gentle walk or mobility is optional if it feels good. Do not make up missed mileage.",
           "cal": null
         }
       ]
@@ -1238,18 +1231,18 @@
       "start": "2027-01-11",
       "end": "2027-01-17",
       "phase": "Marathon preparation",
-      "total": 43,
+      "total": 26,
       "cutback": false,
       "days": [
         {
           "date": "2027-01-11",
           "dow": 0,
           "type": "easy",
-          "miles": 6,
-          "title": "Recovery run",
-          "paceKey": "recovery",
-          "desc": "Run 6 miles at 9:55/mi. Let the pace slow if you cannot speak in full sentences. Use a flat route and start at 9:55/mi for the first mile. Keep it at RPE 2 out of 10.",
-          "pace": "9:55/mi",
+          "miles": 4,
+          "title": "Easy run",
+          "paceKey": "easy",
+          "pace": "9:30–10:30/mi · conversational",
+          "desc": "Run 4 miles at an easy, full-sentence conversational effort. Slow down or take walk breaks as needed. If fatigue persists, shorten or rest rather than making up mileage.",
           "cal": {
             "allDay": true
           }
@@ -1258,11 +1251,11 @@
           "date": "2027-01-12",
           "dow": 1,
           "type": "easy",
-          "miles": 7,
-          "title": "Easy aerobic run",
+          "miles": 5,
+          "title": "Easy run",
           "paceKey": "easy",
-          "desc": "Run 7 miles at 9:25/mi. Let the pace slow if you cannot speak in full sentences. Start the first mile at 9:55/mi, then settle into a pace where you can speak in full sentences. If recovered and pain-free, include 4 × 15 seconds on flat ground at 7:15/mi with 75 seconds of jogging at 9:55/mi between. Strides should feel smooth at about RPE 6 out of 10. Do Strength A after the run if recovered. Keep 2–3 good reps in reserve.",
-          "pace": "9:25/mi",
+          "pace": "9:30–10:30/mi · conversational",
+          "desc": "Run 5 miles at an easy, full-sentence conversational effort. Slow down or take walk breaks as needed. If fatigue persists, shorten or rest rather than making up mileage. Strength A is optional after the run if fully recovered; one light set, no soreness.",
           "cal": {
             "allDay": true
           }
@@ -1270,25 +1263,23 @@
         {
           "date": "2027-01-13",
           "dow": 2,
-          "type": "easy",
-          "miles": 6,
-          "title": "Easy mileage",
-          "paceKey": "easy",
-          "desc": "Run 6 miles at 9:25/mi. Let the pace slow if you cannot speak in full sentences. Keep your cadence relaxed and let the pace drift slower uphill. Finish as easily as you started.",
-          "pace": "9:25/mi",
-          "cal": {
-            "allDay": true
-          }
+          "type": "rest",
+          "miles": 0,
+          "title": "Rest",
+          "paceKey": null,
+          "pace": "Rest",
+          "desc": "Rest. A gentle walk or mobility is optional if it feels good. Do not make up missed mileage.",
+          "cal": null
         },
         {
           "date": "2027-01-14",
           "dow": 3,
-          "type": "easy",
-          "miles": 7,
-          "title": "Easy run before Saturday",
-          "paceKey": "easy",
-          "desc": "Run 7 miles at 9:25/mi. Let the pace slow if you cannot speak in full sentences. Keep the route flat and the effort low so your legs feel fresh on Saturday. Do Strength B after the run, upper-body/core only. Complete one light set per exercise.",
-          "pace": "9:25/mi",
+          "type": "quality",
+          "miles": 5,
+          "title": "Optional 2 × 1 mile at marathon pace",
+          "paceKey": "mp",
+          "pace": "8:46/mi work blocks · 9:30–10:30/mi easy",
+          "desc": "Warm up 1.5 miles easy. Run 2 × 1 mile at 8:46/mi with 0.5 mile easy jog between, then cool down 1 mile. Only do marathon-pace work if rested and easy running has felt normal; otherwise run shorter and easy or rest.",
           "cal": {
             "allDay": true
           }
@@ -1298,21 +1289,21 @@
           "dow": 4,
           "type": "rest",
           "miles": 0,
-          "title": "Rest before the long run",
+          "title": "Rest",
           "paceKey": null,
-          "desc": "Run 0 miles. Optional 15–20 minute walk at RPE 1–2 out of 10. Set out your shoes, water and familiar fuel for Saturday.",
           "pace": "Rest",
+          "desc": "Rest. A gentle walk or mobility is optional if it feels good. Do not make up missed mileage.",
           "cal": null
         },
         {
           "date": "2027-01-16",
           "dow": 5,
           "type": "long",
-          "miles": 17,
-          "title": "17-mile race rehearsal",
+          "miles": 12,
+          "title": "Easy long run",
           "paceKey": "long",
-          "desc": "Run 7 miles at 9:35/mi. Run 2 × 2 miles at 8:01/mi with 1 mile at 9:35/mi between. Cool down for 5 miles at 9:35/mi. Pace climbs by effort and use your race breakfast, shoes and fueling. Run all 17 easy if goal pace feels strained. Shorten if recovery has been poor. Stop at 3 hours.",
-          "pace": "9:35/mi easy · 8:01/mi work blocks",
+          "pace": "9:45–10:45/mi · conversational",
+          "desc": "Run up to 12 miles easy only if recovery and recent long runs support it. Do not exceed your longest comfortable recent long run by more than 1 mile (up to 2 only after consistent weeks and a low-fatigue check-in). Keep hills conversational, practice familiar fueling, and stop at 3 hours or sooner if tired. Optional controlled goal-pace blocks on Thursday if recovered.",
           "cal": {
             "allDay": true
           },
@@ -1323,10 +1314,10 @@
           "dow": 6,
           "type": "rest",
           "miles": 0,
-          "title": "Rest after the long run",
+          "title": "Rest after long run",
           "paceKey": null,
-          "desc": "Run 0 miles. Optional 15–25 minute relaxed walk. Check how your legs feel on stairs and use Monday as rest if walking still feels unusually hard.",
           "pace": "Rest",
+          "desc": "Rest. A gentle walk or mobility is optional if it feels good. Do not make up missed mileage.",
           "cal": null
         }
       ]
@@ -1336,18 +1327,18 @@
       "start": "2027-01-18",
       "end": "2027-01-24",
       "phase": "Marathon preparation",
-      "total": 50,
+      "total": 31,
       "cutback": false,
       "days": [
         {
           "date": "2027-01-18",
           "dow": 0,
           "type": "easy",
-          "miles": 6,
-          "title": "Recovery run",
-          "paceKey": "recovery",
-          "desc": "Run 6 miles at 9:55/mi. Let the pace slow if you cannot speak in full sentences. Use a flat route and start at 9:55/mi for the first mile. Keep it at RPE 2 out of 10.",
-          "pace": "9:55/mi",
+          "miles": 5,
+          "title": "Easy run",
+          "paceKey": "easy",
+          "pace": "9:30–10:30/mi · conversational",
+          "desc": "Run 5 miles at an easy, full-sentence conversational effort. Slow down or take walk breaks as needed. If fatigue persists, shorten or rest rather than making up mileage.",
           "cal": {
             "allDay": true
           }
@@ -1356,11 +1347,11 @@
           "date": "2027-01-19",
           "dow": 1,
           "type": "easy",
-          "miles": 9,
-          "title": "Easy aerobic run",
+          "miles": 5,
+          "title": "Easy run",
           "paceKey": "easy",
-          "desc": "Run 9 miles at 9:25/mi. Let the pace slow if you cannot speak in full sentences. Start the first mile at 9:55/mi, then settle into a pace where you can speak in full sentences. Strength A is optional after the run. Do one light set per exercise if recovered.",
-          "pace": "9:25/mi",
+          "pace": "9:30–10:30/mi · conversational",
+          "desc": "Run 5 miles at an easy, full-sentence conversational effort. Slow down or take walk breaks as needed. If fatigue persists, shorten or rest rather than making up mileage. Strength A is optional after the run if fully recovered; one light set, no soreness.",
           "cal": {
             "allDay": true
           }
@@ -1368,25 +1359,23 @@
         {
           "date": "2027-01-20",
           "dow": 2,
-          "type": "easy",
-          "miles": 9,
-          "title": "Easy mileage",
-          "paceKey": "easy",
-          "desc": "Run 9 miles at 9:25/mi. Let the pace slow if you cannot speak in full sentences. Keep your cadence relaxed and let the pace drift slower uphill. Finish as easily as you started.",
-          "pace": "9:25/mi",
-          "cal": {
-            "allDay": true
-          }
+          "type": "rest",
+          "miles": 0,
+          "title": "Rest",
+          "paceKey": null,
+          "pace": "Rest",
+          "desc": "Rest. A gentle walk or mobility is optional if it feels good. Do not make up missed mileage.",
+          "cal": null
         },
         {
           "date": "2027-01-21",
           "dow": 3,
-          "type": "easy",
-          "miles": 6,
-          "title": "Easy run before Saturday",
-          "paceKey": "easy",
-          "desc": "Run 6 miles at 9:25/mi. Let the pace slow if you cannot speak in full sentences. Keep the route flat and the effort low so your legs feel fresh on Saturday.",
-          "pace": "9:25/mi",
+          "type": "quality",
+          "miles": 5,
+          "title": "Optional 2 miles at marathon pace",
+          "paceKey": "mp",
+          "pace": "8:46/mi work blocks · 9:30–10:30/mi easy",
+          "desc": "Warm up 1.5 miles easy, run 2 controlled miles at 8:46/mi, then cool down 1.5 miles. Only do marathon-pace work if rested and easy running has felt normal; otherwise run shorter and easy or rest.",
           "cal": {
             "allDay": true
           }
@@ -1396,35 +1385,35 @@
           "dow": 4,
           "type": "rest",
           "miles": 0,
-          "title": "Rest before the long run",
+          "title": "Rest",
           "paceKey": null,
-          "desc": "Run 0 miles. Optional 15–20 minute walk at RPE 1–2 out of 10. Set out your shoes, water and familiar fuel for Saturday.",
           "pace": "Rest",
+          "desc": "Rest. A gentle walk or mobility is optional if it feels good. Do not make up missed mileage.",
           "cal": null
         },
         {
           "date": "2027-01-23",
           "dow": 5,
           "type": "long",
-          "miles": 20,
-          "title": "20-mile peak long run",
+          "miles": 16,
+          "title": "Easy long run",
           "paceKey": "long",
-          "desc": "Run up to 20 miles or 3 hours 15 minutes, whichever comes first, if you completed the 43-mile build and recovered normally from the 17-mile rehearsal. Target 9:35/mi on flats and start the first 2 miles at 9:55/mi. Keep rolling sections conversational. Wear your race shoes and start your practiced fueling early. If fatigue persists, cap it at 18 miles or 3 hours and reduce weekday volume as needed. If the rehearsal was poorly tolerated, repeat the last comfortable long-run distance.",
-          "pace": "9:35/mi",
+          "pace": "9:45–10:45/mi · conversational",
+          "desc": "Run up to 16 miles easy only if recovery and recent long runs support it. Do not exceed your longest comfortable recent long run by more than 1 mile (up to 2 only after consistent weeks and a low-fatigue check-in). Keep hills conversational, practice familiar fueling, and stop at 3 hours or sooner if tired. 16 is a ceiling, not a target to force. Only go beyond 14 if a recent 14-mile run was comfortable and you are recovered; otherwise cap at 12–14 or shorter.",
           "cal": {
             "allDay": true
           },
-          "maxDurationMinutes": 195
+          "maxDurationMinutes": 180
         },
         {
           "date": "2027-01-24",
           "dow": 6,
           "type": "rest",
           "miles": 0,
-          "title": "Rest after the long run",
+          "title": "Rest after long run",
           "paceKey": null,
-          "desc": "Run 0 miles. Optional 15–25 minute relaxed walk. Check how your legs feel on stairs and use Monday as rest if walking still feels unusually hard.",
           "pace": "Rest",
+          "desc": "Rest. A gentle walk or mobility is optional if it feels good. Do not make up missed mileage.",
           "cal": null
         }
       ]
@@ -1434,18 +1423,18 @@
       "start": "2027-01-25",
       "end": "2027-01-31",
       "phase": "Taper",
-      "total": 30,
+      "total": 21,
       "cutback": true,
       "days": [
         {
           "date": "2027-01-25",
           "dow": 0,
           "type": "easy",
-          "miles": 4,
-          "title": "Recovery run",
-          "paceKey": "recovery",
-          "desc": "Run 4 miles at 9:55/mi. Let the pace slow if you cannot speak in full sentences. Use a flat route and start at 9:55/mi for the first mile. Keep it at RPE 2 out of 10.",
-          "pace": "9:55/mi",
+          "miles": 3,
+          "title": "Easy run",
+          "paceKey": "easy",
+          "pace": "9:30–10:30/mi · conversational",
+          "desc": "Run 3 miles at an easy, full-sentence conversational effort. Slow down or take walk breaks as needed. If fatigue persists, shorten or rest rather than making up mileage.",
           "cal": {
             "allDay": true
           }
@@ -1454,11 +1443,11 @@
           "date": "2027-01-26",
           "dow": 1,
           "type": "easy",
-          "miles": 5,
-          "title": "Easy aerobic run",
+          "miles": 4,
+          "title": "Easy run",
           "paceKey": "easy",
-          "desc": "Run 5 miles at 9:25/mi. Let the pace slow if you cannot speak in full sentences. Start the first mile at 9:55/mi, then settle into a pace where you can speak in full sentences. Keep the last mile easy and skip heavy lifting. Strength A is optional after the run. Do one light set per exercise if recovered.",
-          "pace": "9:25/mi",
+          "pace": "9:30–10:30/mi · conversational",
+          "desc": "Run 4 miles at an easy, full-sentence conversational effort. Slow down or take walk breaks as needed. If fatigue persists, shorten or rest rather than making up mileage.",
           "cal": {
             "allDay": true
           }
@@ -1466,25 +1455,23 @@
         {
           "date": "2027-01-27",
           "dow": 2,
-          "type": "easy",
-          "miles": 3,
-          "title": "Easy mileage",
-          "paceKey": "easy",
-          "desc": "Run 3 miles at 9:25/mi. Let the pace slow if you cannot speak in full sentences. Keep your cadence relaxed and let the pace drift slower uphill. Finish as easily as you started.",
-          "pace": "9:25/mi",
-          "cal": {
-            "allDay": true
-          }
+          "type": "rest",
+          "miles": 0,
+          "title": "Rest",
+          "paceKey": null,
+          "pace": "Rest",
+          "desc": "Rest. A gentle walk or mobility is optional if it feels good. Do not make up missed mileage.",
+          "cal": null
         },
         {
           "date": "2027-01-28",
           "dow": 3,
           "type": "quality",
-          "miles": 6,
-          "title": "3 miles at marathon pace during taper",
+          "miles": 4,
+          "title": "Optional 1 mile at marathon pace",
           "paceKey": "mp",
-          "desc": "Warm up for 1.5 miles at 9:25/mi. Run 3 continuous miles at 8:01/mi. Cool down for 1.5 miles at 9:25/mi. Finish with energy to spare. If still fatigued or the pace feels hard early, finish the remaining mileage at 9:25/mi if comfortable.",
-          "pace": "8:01/mi work blocks · 9:25/mi easy",
+          "pace": "8:46/mi work blocks · 9:30–10:30/mi easy",
+          "desc": "Warm up 1.5 miles easy, run 1 relaxed mile around 8:46/mi, then cool down 1.5 miles. Only do marathon-pace work if rested and easy running has felt normal; otherwise run shorter and easy or rest.",
           "cal": {
             "allDay": true
           }
@@ -1494,21 +1481,21 @@
           "dow": 4,
           "type": "rest",
           "miles": 0,
-          "title": "Rest before the long run",
+          "title": "Rest",
           "paceKey": null,
-          "desc": "Run 0 miles. Optional 15–20 minute walk at RPE 1–2 out of 10. Set out your shoes, water and familiar fuel for Saturday.",
           "pace": "Rest",
+          "desc": "Rest. A gentle walk or mobility is optional if it feels good. Do not make up missed mileage.",
           "cal": null
         },
         {
           "date": "2027-01-30",
           "dow": 5,
           "type": "long",
-          "miles": 12,
+          "miles": 10,
           "title": "Easy long run",
           "paceKey": "long",
-          "desc": "Run 12 miles at 9:35/mi on flat sections. Start the first 2 miles at 9:55/mi. Keep climbs conversational and let the splits vary. Stop at 3 hours. If you are still fatigued, repeat your last comfortably completed long run.",
-          "pace": "9:35/mi",
+          "pace": "9:45–10:45/mi · conversational",
+          "desc": "Run up to 10 miles easy only if recovery and recent long runs support it. Do not exceed your longest comfortable recent long run by more than 1 mile (up to 2 only after consistent weeks and a low-fatigue check-in). Keep hills conversational, practice familiar fueling, and stop at 3 hours or sooner if tired. Taper: prioritize recovery; no fast finish.",
           "cal": {
             "allDay": true
           },
@@ -1519,10 +1506,10 @@
           "dow": 6,
           "type": "rest",
           "miles": 0,
-          "title": "Rest after the long run",
+          "title": "Rest after long run",
           "paceKey": null,
-          "desc": "Run 0 miles. Optional 15–25 minute relaxed walk. Check how your legs feel on stairs and use Monday as rest if walking still feels unusually hard.",
           "pace": "Rest",
+          "desc": "Rest. A gentle walk or mobility is optional if it feels good. Do not make up missed mileage.",
           "cal": null
         }
       ]
@@ -1532,7 +1519,7 @@
       "start": "2027-02-01",
       "end": "2027-02-07",
       "phase": "Taper",
-      "total": 22,
+      "total": 15,
       "cutback": true,
       "days": [
         {
@@ -1540,10 +1527,10 @@
           "dow": 0,
           "type": "easy",
           "miles": 3,
-          "title": "Recovery run",
-          "paceKey": "recovery",
-          "desc": "Run 3 miles at 9:55/mi. Let the pace slow if you cannot speak in full sentences. Use a flat route and start at 9:55/mi for the first mile. Keep it at RPE 2 out of 10.",
-          "pace": "9:55/mi",
+          "title": "Easy run",
+          "paceKey": "easy",
+          "pace": "9:30–10:30/mi · conversational",
+          "desc": "Run 3 miles at an easy, full-sentence conversational effort. Slow down or take walk breaks as needed. If fatigue persists, shorten or rest rather than making up mileage.",
           "cal": {
             "allDay": true
           }
@@ -1552,11 +1539,11 @@
           "date": "2027-02-02",
           "dow": 1,
           "type": "easy",
-          "miles": 4,
-          "title": "Easy aerobic run",
+          "miles": 3,
+          "title": "Easy run",
           "paceKey": "easy",
-          "desc": "Run 4 miles at 9:25/mi. Let the pace slow if you cannot speak in full sentences. Start the first mile at 9:55/mi, then settle into a pace where you can speak in full sentences. Keep the last mile easy and skip heavy lifting. Strength A is optional after the run. Do one light set per exercise if recovered.",
-          "pace": "9:25/mi",
+          "pace": "9:30–10:30/mi · conversational",
+          "desc": "Run 3 miles at an easy, full-sentence conversational effort. Slow down or take walk breaks as needed. If fatigue persists, shorten or rest rather than making up mileage.",
           "cal": {
             "allDay": true
           }
@@ -1564,25 +1551,23 @@
         {
           "date": "2027-02-03",
           "dow": 2,
-          "type": "easy",
-          "miles": 3,
-          "title": "Easy mileage",
-          "paceKey": "easy",
-          "desc": "Run 3 miles at 9:25/mi. Let the pace slow if you cannot speak in full sentences. Keep your cadence relaxed and let the pace drift slower uphill. Finish as easily as you started.",
-          "pace": "9:25/mi",
-          "cal": {
-            "allDay": true
-          }
+          "type": "rest",
+          "miles": 0,
+          "title": "Rest",
+          "paceKey": null,
+          "pace": "Rest",
+          "desc": "Rest. A gentle walk or mobility is optional if it feels good. Do not make up missed mileage.",
+          "cal": null
         },
         {
           "date": "2027-02-04",
           "dow": 3,
-          "type": "quality",
-          "miles": 4,
-          "title": "2 × 0.75 mile at marathon pace",
-          "paceKey": "mp",
-          "desc": "Warm up for 1.25 miles at 9:25/mi. Run 2 × 0.75 mile at 8:01/mi. Jog 0.25 mile at 9:55/mi between reps. Cool down for 1 mile at 9:25/mi. Keep your stride relaxed and let the recovery jog reset your breathing. If still fatigued or the pace feels hard early, finish the remaining mileage at 9:25/mi if comfortable.",
-          "pace": "8:01/mi work blocks · 9:25/mi easy",
+          "type": "easy",
+          "miles": 3,
+          "title": "Easy run",
+          "paceKey": "easy",
+          "pace": "9:30–10:30/mi · conversational",
+          "desc": "Run 3 miles at an easy, full-sentence conversational effort. Slow down or take walk breaks as needed. If fatigue persists, shorten or rest rather than making up mileage.",
           "cal": {
             "allDay": true
           }
@@ -1592,21 +1577,21 @@
           "dow": 4,
           "type": "rest",
           "miles": 0,
-          "title": "Rest before the long run",
+          "title": "Rest",
           "paceKey": null,
-          "desc": "Run 0 miles. Optional 15–20 minute walk at RPE 1–2 out of 10. Set out your shoes, water and familiar fuel for Saturday.",
           "pace": "Rest",
+          "desc": "Rest. A gentle walk or mobility is optional if it feels good. Do not make up missed mileage.",
           "cal": null
         },
         {
           "date": "2027-02-06",
           "dow": 5,
           "type": "long",
-          "miles": 8,
+          "miles": 6,
           "title": "Easy long run",
           "paceKey": "long",
-          "desc": "Run 8 miles at 9:35/mi on flat sections. Start the first 2 miles at 9:55/mi. Keep climbs conversational and let the splits vary. Stop at 3 hours. If you are still fatigued, repeat your last comfortably completed long run.",
-          "pace": "9:35/mi",
+          "pace": "9:45–10:45/mi · conversational",
+          "desc": "Run up to 6 miles easy only if recovery and recent long runs support it. Do not exceed your longest comfortable recent long run by more than 1 mile (up to 2 only after consistent weeks and a low-fatigue check-in). Keep hills conversational, practice familiar fueling, and stop at 3 hours or sooner if tired. Taper: short and comfortable; rest if fatigue returns.",
           "cal": {
             "allDay": true
           },
@@ -1617,10 +1602,10 @@
           "dow": 6,
           "type": "rest",
           "miles": 0,
-          "title": "Rest after the long run",
+          "title": "Rest after long run",
           "paceKey": null,
-          "desc": "Run 0 miles. Optional 15–25 minute relaxed walk. Check how your legs feel on stairs and use Monday as rest if walking still feels unusually hard.",
           "pace": "Rest",
+          "desc": "Rest. A gentle walk or mobility is optional if it feels good. Do not make up missed mileage.",
           "cal": null
         }
       ]
@@ -1630,7 +1615,7 @@
       "start": "2027-02-08",
       "end": "2027-02-14",
       "phase": "Taper",
-      "total": 35.2,
+      "total": 34.2,
       "cutback": true,
       "days": [
         {
@@ -1640,19 +1625,19 @@
           "miles": 0,
           "title": "Race-week rest",
           "paceKey": null,
-          "desc": "Run 0 miles. Take normal walks and 5 minutes of gentle mobility if it helps you feel loose. Skip hard strength and save your legs for Sunday.",
           "pace": "Rest",
+          "desc": "Rest. A gentle walk or mobility is optional if it feels good. Do not make up missed mileage.",
           "cal": null
         },
         {
           "date": "2027-02-09",
           "dow": 1,
           "type": "easy",
-          "miles": 4,
-          "title": "Easy aerobic run",
+          "miles": 3,
+          "title": "Easy race-week run",
           "paceKey": "easy",
-          "desc": "Run 4 miles at 9:25/mi. Let the pace slow if you cannot speak in full sentences. Start the first mile at 9:55/mi, then settle into a pace where you can speak in full sentences. Keep the last mile easy and skip heavy lifting.",
-          "pace": "9:25/mi",
+          "pace": "9:30–10:30/mi · conversational",
+          "desc": "Run 3 miles at an easy, full-sentence conversational effort. Slow down or take walk breaks as needed. If fatigue persists, shorten or rest rather than making up mileage.",
           "cal": {
             "allDay": true
           }
@@ -1664,8 +1649,8 @@
           "miles": 0,
           "title": "Race-week rest",
           "paceKey": null,
-          "desc": "Run 0 miles. Take normal walks and 5 minutes of gentle mobility if it helps you feel loose. Skip hard strength and save your legs for Sunday.",
           "pace": "Rest",
+          "desc": "Rest. A gentle walk or mobility is optional if it feels good. Do not make up missed mileage.",
           "cal": null
         },
         {
@@ -1673,10 +1658,10 @@
           "dow": 3,
           "type": "quality",
           "miles": 3,
-          "title": "2 × 0.5 mile at marathon pace",
+          "title": "Optional 2 × 0.5 mile at marathon pace",
           "paceKey": "mp",
-          "desc": "Warm up for 1 mile at 9:25/mi. Run 2 × 0.5 mile at 8:01/mi. Jog 0.25 mile at 9:55/mi between reps. Cool down for 0.75 miles at 9:25/mi. Finish fresh and keep the rest of the day easy. If still fatigued or the pace feels hard early, finish the remaining mileage at 9:25/mi if comfortable.",
-          "pace": "8:01/mi work blocks · 9:25/mi easy",
+          "pace": "8:46/mi work blocks · 9:30–10:30/mi easy",
+          "desc": "Warm up 1 mile easy. Run 2 × 0.5 mile at 8:46/mi with 0.25 mile easy jog between, then cool down 0.75 mile. Only do marathon-pace work if rested and easy running has felt normal; otherwise run shorter and easy or rest.",
           "cal": {
             "allDay": true
           }
@@ -1688,8 +1673,8 @@
           "miles": 0,
           "title": "Race-week rest",
           "paceKey": null,
-          "desc": "Run 0 miles. Take normal walks and 5 minutes of gentle mobility if it helps you feel loose. Skip hard strength and save your legs for Sunday.",
           "pace": "Rest",
+          "desc": "Rest. A gentle walk or mobility is optional if it feels good. Do not make up missed mileage.",
           "cal": null
         },
         {
@@ -1699,8 +1684,8 @@
           "miles": 2,
           "title": "Optional race shakeout",
           "paceKey": "easy",
-          "desc": "Run 2 flat miles at 10:00/mi. Let the pace slow if you cannot speak in full sentences. Keep the first mile at 9:55/mi and finish relaxed. Take full rest instead if you feel more comfortable resting before a race.",
-          "pace": "10:00/mi",
+          "pace": "9:30–10:30/mi · conversational",
+          "desc": "Run 2 miles at an easy, full-sentence conversational effort. Slow down or take walk breaks as needed. If fatigue persists, shorten or rest rather than making up mileage. Take full rest instead if you prefer.",
           "cal": {
             "allDay": true
           }
@@ -1712,8 +1697,8 @@
           "miles": 26.2,
           "title": "Austin Marathon",
           "paceKey": "mp",
-          "desc": "Run 26.2 miles. Open miles 1–3 around 8:07/mi on flat ground and keep climbs controlled. Settle near 8:00/mi on flatter miles through mile 20, using even effort on climbs and descents. Aim to pass halfway near 1:45. After mile 20, hold your rhythm if you can still run smoothly. Use official mile markers and elapsed time to check pacing. Start your practiced fueling early and follow the same schedule you rehearsed.",
-          "pace": "8:01/mi average · 3:30 finish",
+          "pace": "8:46/mi average · 3:50 finish",
+          "desc": "A 3:50 finish is an aspirational goal if recovered and training supports it. Start comfortably around 8:55/mi on flat sections, then aim for about 8:46/mi by effort; let hills dictate pace. Halfway target is about 1:55. Use official mile markers and familiar fueling, and choose a slower finish or stop if recovery, pain or fatigue warrants it. Reassess fit to race before race day.",
           "cal": {
             "allDay": true
           }
@@ -1722,10 +1707,10 @@
     }
   ],
   "strength": {
-    "A": "Strength A after Tuesday: split squat 6–8/side, push-up 6–12, single-leg glute bridge 8–12/side, straight-knee calf raise 10–15/side, side plank 20–30 sec/side. One set for the first two full weeks, then two sets; finish each with 2–3 good reps left. Add backpack/dumbbell load when the top of the range is smooth. Do not lift to failure or chase soreness.",
-    "B": "Strength B after Thursday: row or assisted pull-up 6–12, dead bug 6–8/side, side plank 20–30 sec/side. Two controlled sets. On easy Thursdays only, add one or two sets of step-up 6–8/side, hamstring bridge walkout 4–6, and bent-knee calf raise 10–15/side. On quality Thursdays skip the extra lower-body work. In taper, reduce to one light set; no hard leg lifting in race week."
+    "A": "Strength A after Tuesday: split squat 6–8/side, push-up 6–12, single-leg glute bridge 8–12/side, straight-knee calf raise 10–15/side, side plank 20–30 sec/side. Optional one light set if fully recovered; avoid soreness and never lift to failure.",
+    "B": "Strength B: optional upper-body/core only, row or assisted pull-up 6–12, dead bug 6–8/side, side plank 20–30 sec/side. One light set only if recovered; skip during taper if tired."
   },
-  "progressionRule": "Advance when recent mileage and long runs feel manageable and recovery is normal. Repeat or reduce the last well-tolerated week if fatigue persists. Keep one structured workout per week and Saturday long runs. Cap long runs at three hours except the conditional 3:15 peak on January 23. Attempt 50 miles after the 43-mile week and normal recovery from the rehearsal. Begin taper January 25.",
+  "progressionRule": "Recovery first: run four days per week when comfortable. Repeat or reduce the last well-tolerated week if fatigue persists. Do not catch up. Advance long runs only by 1 mile beyond recent comfortable distance, or 2 miles after strong consistency and a low-fatigue check-in. Cap at 3 hours; 16 miles is a conditional ceiling, not a requirement. Begin taper January 25.",
   "sources": [
     "https://www.halhigdon.com/training-programs/marathon-training/novice-1-marathon/",
     "https://www.nhs.uk/live-well/exercise/how-to-improve-strength-flexibility/",
@@ -1733,8 +1718,8 @@
     "https://www.ausport.gov.au/ais/nutrition/supplements/group_a/sports-foods2/sports-gels",
     "https://www.halhigdon.com/training-programs/marathon-training/intermediate-1-marathon/"
   ],
-  "version": "stephen-330-2026-11-30-20mi",
-  "qualityRule": "Warm-ups, recovery jogs and cool-downs are included in the stated mileage. Do the faster blocks when easy effort and recovery have been normal. If not, run easy at the same or shorter distance.",
+  "version": "stephen-350-2026-12-23-recovery",
+  "qualityRule": "Goal-pace work is optional and only when recovered; substitute easy running or rest. Warm-ups, recovery jogs and cool-downs count toward total mileage.",
   "longRunProgression": {
     "readyStepMiles": 2,
     "defaultStepMiles": 1,
@@ -1752,14 +1737,14 @@
     },
     {
       "date": "2027-01-17",
-      "title": "3:30 readiness review",
-      "review": "Check that the 43-mile build and 17-mile rehearsal were well tolerated. Use recovery to choose the 20-mile peak or 18-mile fallback. Practice Austin hill pacing and race fueling at your 3:30 goal effort."
+      "title": "3:50 readiness review",
+      "review": "Assess recent Garmin mileage, longest comfortable run, and whether fatigue has resolved. If not adequately prepared, shift toward a comfortable finish or reconsider racing; no catch-up mileage."
     }
   ],
   "racePreparation": {
-    "trainingPriority": "Consistent weeks and recovery take priority over hitting a higher peak number. Keep long runs mostly easy; practice controlled goal-pace blocks only when readiness conditions are met.",
+    "trainingPriority": "Recovery, consistency and arriving healthy matter more than any mileage or time target. Keep long runs easy; faster work is optional.",
     "fuelPractice": "For runs lasting 1–2.5 hours, build toward 30–60 g carbohydrate per hour using familiar products. For longer race-duration efforts, higher intakes may help but require gradual gut training and individual tolerance; never introduce an untested intake on race day.",
-    "goalReview": "Train for 3:30 at Austin. Use December and January workouts to refine race effort, hill pacing and fueling."
+    "goalReview": "3:50 is a tentative goal (8:46/mi) if training and recovery support it. Reassess January 17; choose a slower finish or defer if needed."
   },
   "goalPaceProgression": [
     {
@@ -1793,39 +1778,24 @@
       "pace": "8:10/mi work blocks · 9:25/mi easy"
     },
     {
-      "date": "2026-12-24",
-      "workout": "3 continuous miles near marathon pace",
-      "pace": "8:01/mi work blocks · 9:25/mi easy"
+      "date": "2027-01-14",
+      "workout": "Optional 2 × 1 mile at marathon pace",
+      "pace": "8:46/mi work blocks · 9:30–10:30/mi easy"
     },
     {
-      "date": "2026-12-31",
-      "workout": "2 × 2 miles near marathon pace",
-      "pace": "8:01/mi work blocks · 9:25/mi easy"
-    },
-    {
-      "date": "2027-01-07",
-      "workout": "2 light marathon-pace miles",
-      "pace": "8:01/mi work blocks · 9:25/mi easy"
-    },
-    {
-      "date": "2027-01-16",
-      "workout": "17-mile race rehearsal",
-      "pace": "9:35/mi easy · 8:01/mi work blocks"
+      "date": "2027-01-21",
+      "workout": "Optional 2 miles at marathon pace",
+      "pace": "8:46/mi work blocks · 9:30–10:30/mi easy"
     },
     {
       "date": "2027-01-28",
-      "workout": "3 miles at marathon pace during taper",
-      "pace": "8:01/mi work blocks · 9:25/mi easy"
-    },
-    {
-      "date": "2027-02-04",
-      "workout": "2 × 0.75 mile at marathon pace",
-      "pace": "8:01/mi work blocks · 9:25/mi easy"
+      "workout": "Optional 1 mile at marathon pace",
+      "pace": "8:46/mi work blocks · 9:30–10:30/mi easy"
     },
     {
       "date": "2027-02-11",
-      "workout": "2 × 0.5 mile at marathon pace",
-      "pace": "8:01/mi work blocks · 9:25/mi easy"
+      "workout": "Optional 2 × 0.5 mile at marathon pace",
+      "pace": "8:46/mi work blocks · 9:30–10:30/mi easy"
     }
   ]
 }
